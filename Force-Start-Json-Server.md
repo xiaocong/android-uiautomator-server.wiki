@@ -18,6 +18,6 @@ Note that gradlew cC will get stuck at 96% or so but the server has started. Go 
 If adb server stops, or disconnected or unplug and plug phone....just run the batch file again and continue.
 
 
-NB: This works with one device connected, the problem is I don't know how to specify the device in the gradlew staff. If anyone knows, please edit on this.
+**NB:** This works with one device connected, the problem is I don't know how to specify the device in the gradlew staff. If anyone knows, please edit on this.
 
 
